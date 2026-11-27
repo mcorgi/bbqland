@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500&display=swap&text=%E7%81%AB%E3%81%A8%E6%97%A8%E5%91%B3%E3%81%AE%E3%80%81%E5%87%BA%E4%BC%9A%E3%81%84" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=6" />
+  <link rel="stylesheet" href="css/styles.css?v=7" />
   <script src="js/main.js?v=5" defer></script>
 </head>
 <body>
@@ -71,57 +71,52 @@
         <p class="eyebrow reveal">Menu</p>
         <h1 class="display reveal" style="--d: .05s">The <em>menu.</em></h1>
         <p class="lede reveal" style="--d: .1s">Premium proteins for the grill, kitchen favorites, drinks and desserts. Ask your server about today's selections.</p>
-        <div class="printed reveal" style="--d: .15s" data-printed>
-          <div class="printed__tabs" role="tablist" aria-label="Printed menus">
-            <button type="button" role="tab" id="tab-dinner" aria-controls="printed-dinner" aria-selected="true">Dinner</button>
-            <button type="button" role="tab" id="tab-lunch" aria-controls="printed-lunch" aria-selected="false">Lunch</button>
-          </div>
-          <div class="printed__panel" id="printed-dinner" role="tabpanel" aria-labelledby="tab-dinner">
-            <a class="printed__sheet" href="images/menus/dinner-menu.jpg" target="_blank" rel="noopener">
-              <img src="images/menus/dinner-menu-sm.jpg" srcset="images/menus/dinner-menu-sm.jpg 1300w, images/menus/dinner-menu.jpg 2600w" sizes="(max-width: 1280px) 100vw, 1180px" width="1300" height="852" alt="The printed BBQ Land dinner menu. Every item is also listed as text further down this page." decoding="async" />
-            </a>
-            <div class="printed__links">
-              <a class="link" href="images/menus/dinner-menu.jpg" target="_blank" rel="noopener">Open Full Size <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-              <a class="link" href="menus/bbq-land-dinner-menu.pdf" target="_blank" rel="noopener">Download PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg></a>
-            </div>
-          </div>
-          <div class="printed__panel" id="printed-lunch" role="tabpanel" aria-labelledby="tab-lunch">
-            <div class="printed__pair">
-              <a class="printed__sheet" href="images/menus/lunch-menu.jpg" target="_blank" rel="noopener">
-                <img src="images/menus/lunch-menu.jpg" width="1400" height="1960" alt="The printed BBQ Land lunch menu. The lunch specials are also listed as text further down this page." loading="lazy" decoding="async" />
-              </a>
-              <a class="printed__sheet" href="images/menus/lunch-menu-zh.jpg" target="_blank" rel="noopener" lang="zh">
-                <img src="images/menus/lunch-menu-zh.jpg" width="1400" height="1960" alt="午市菜单 (Lunch menu in Chinese)" loading="lazy" decoding="async" />
-              </a>
-            </div>
-            <div class="printed__links">
-              <a class="link" href="images/menus/lunch-menu.jpg" target="_blank" rel="noopener">Open Full Size <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-              <a class="link" href="menus/bbq-land-lunch-menu.pdf" target="_blank" rel="noopener">Download PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg></a>
-            </div>
-          </div>
+        <div class="actions">
+          <a class="btn btn--solid" href="menus/bbq-land-menu-book-en.pdf" target="_blank" rel="noopener">Open Menu PDF</a>
+          <a class="btn btn--ghost" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike" target="_blank" rel="noopener">Order Online</a>
         </div>
+        <p class="allergy-note">Please tell your server about any food allergies.</p>
       </div>
     </header>
 
-    <div class="wrap">
-      <div class="menu-tools menu-tools--order">
-        <div class="order-intro">
-          <p class="order-hint">Ordering for pickup? Tap any dish below to order it on Toast.</p>
-          <p class="allergy-note">Before placing your order, please inform your server if a person in your party has a food allergy. Items are cooked to order and may be served raw or undercooked. Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness.</p>
-        </div>
-        <div class="legend"><span><span class="mark" aria-hidden="true" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span> Chef's recommendation</span><span><span class="mark mark--veg" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span> Vegetarian</span></div>
-      </div>
-    </div>
-
     <nav class="menu-nav" aria-label="Menu sections">
       <div class="wrap">
-        <a href="#lunch">Lunch Specials</a>
         <a href="#grill">For the Grill</a>
         <a href="#kitchen">From the Kitchen</a>
-        <a href="#sets">Signature Sets</a>
+        <a href="#mains">Mains</a>
+        <a href="#sets">Build Your Own Set</a>
+        <a href="#lunch">Lunch Specials</a>
         <a href="#drinks">Drinks &amp; Dessert</a>
       </div>
     </nav>
+
+    <section class="menu-book-page wrap" id="grill" aria-labelledby="grill-title">
+      <h2 class="sr-only" id="grill-title">For the Grill</h2>
+      <a class="printed__sheet" href="images/menus/menu-book-2.jpg" target="_blank" rel="noopener" aria-label="Open full-size menu page: For the Grill">
+        <img src="images/menus/menu-book-2.jpg" width="1530" height="1980" alt="For the Grill. Beef, poultry, pork, lamb, seafood, vegetables and add-ons." loading="lazy" decoding="async" />
+      </a>
+    </section>
+
+    <section class="menu-book-page wrap" id="kitchen" aria-labelledby="kitchen-title">
+      <h2 class="sr-only" id="kitchen-title">From the Kitchen</h2>
+      <a class="printed__sheet" href="images/menus/menu-book-3.jpg" target="_blank" rel="noopener" aria-label="Open full-size menu page: From the Kitchen">
+        <img src="images/menus/menu-book-3.jpg" width="1530" height="1980" alt="From the Kitchen. Appetizers and fried bites." loading="lazy" decoding="async" />
+      </a>
+    </section>
+
+    <section class="menu-book-page wrap" id="mains" aria-labelledby="mains-title">
+      <h2 class="sr-only" id="mains-title">Mains</h2>
+      <a class="printed__sheet" href="images/menus/menu-book-4.jpg" target="_blank" rel="noopener" aria-label="Open full-size menu page: Mains">
+        <img src="images/menus/menu-book-4.jpg" width="1530" height="1980" alt="Mains. Rice and noodle dishes, stone pot soups and add-ons." loading="lazy" decoding="async" />
+      </a>
+    </section>
+
+    <section class="menu-book-page wrap" id="sets" aria-labelledby="sets-title">
+      <h2 class="sr-only" id="sets-title">Build Your Own BBQ Set</h2>
+      <a class="printed__sheet" href="images/menus/menu-book-5.jpg" target="_blank" rel="noopener" aria-label="Open full-size menu page: Build Your Own BBQ Set">
+        <img src="images/menus/menu-book-5.jpg" width="1530" height="1980" alt="Build Your Own BBQ Set. Set options and prices for groups of one, two, three, four or six." loading="lazy" decoding="async" />
+      </a>
+    </section>
 
     <section class="menu-section" id="lunch" aria-labelledby="lunch-title">
       <div class="wrap">
@@ -163,258 +158,9 @@
           </div>
           <!-- /cms:lunch -->
         </div>
-      </div>
-    </section>
-
-    <section class="menu-section" id="grill" aria-labelledby="grill-title">
-      <div class="wrap">
-        <div class="menu-section__head reveal">
-          <div>
-            <p class="eyebrow">Dinner</p>
-            <h2 class="title" id="grill-title">For the <em>grill.</em></h2>
-          </div>
-          <p><!-- cms:grill-intro -->Every table has its own grill. Cook each cut the way you like it, and ask us any time for a tip.<!-- /cms:grill-intro --></p>
-        </div>
-        <div class="menu-photos reveal">
-          <figure><img src="images/photos/grill-steak-sm.jpg" alt="A steak searing on the tabletop grill" loading="lazy" decoding="async" /><figcaption>On the grill</figcaption></figure>
-          <figure><img src="images/photos/pork-jowl-sm.jpg" alt="Sliced Berkshire pork jowl with a shiitake mushroom" loading="lazy" decoding="async" /><figcaption>P03 · Berkshire Pork Jowl</figcaption></figure>
-          <figure><img src="images/photos/brisket-enoki-sm.jpg" alt="Thin-sliced brisket rolled around enoki mushrooms" loading="lazy" decoding="async" /><figcaption>B11 · Brisket Wrapped Enoki</figcaption></figure>
-        </div>
-        <div class="menu-cols">
-          <!-- cms:grill -->
-          <div>
-          <div class="menu-group">
-            <h3>Premium Beef</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b01-japanese-a5-wagyua5_507479c6-5c12-4157-915c-34918fb465c8" target="_blank" rel="noopener" aria-label="Order Japanese A5 Wagyu on Toast (opens in a new tab)"><span class="dish__code">B01</span><h4 class="dish__name">Japanese A5 Wagyu</h4><span class="dish__price">48</span>
-              <p class="dish__desc">Whole-cut Japanese A5 Wagyu with exceptional marbling, buttery richness, and melt-in-your-mouth tenderness.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b02-prime-filet-mignon_a047e83e-4f93-42d2-b324-a3157717a178" target="_blank" rel="noopener" aria-label="Order Prime Filet Mignon on Toast (opens in a new tab)"><span class="dish__code">B02</span><h4 class="dish__name">Prime Filet Mignon</h4><span class="dish__price">26</span>
-              <p class="dish__desc">Lean, tender with a buttery-soft bite.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b03-prime-ribeye_0712e5c0-5a85-474c-9814-3b05b12e61d3" target="_blank" rel="noopener" aria-label="Order Prime Ribeye on Toast (opens in a new tab)"><span class="dish__code">B03</span><h4 class="dish__name">Prime Ribeye</h4><span class="dish__price">26</span>
-              <p class="dish__desc">Expertly selected with abundant marbling and exceptional tenderness.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b05-marinated-prime-kalbi_c48bf881-256e-4537-8759-bd07e9aafd2b" target="_blank" rel="noopener" aria-label="Order Marinated Prime Kalbi on Toast (opens in a new tab)"><span class="dish__code">B05</span><h4 class="dish__name">Marinated Prime Kalbi<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">25</span>
-              <p class="dish__desc">Signature marinated, juicy texture, bone-in.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b06-prime-kalbi_aafce49e-bfc0-4ddd-a17d-caa0b3d9e6ea" target="_blank" rel="noopener" aria-label="Order Prime Kalbi on Toast (opens in a new tab)"><span class="dish__code">B06</span><h4 class="dish__name">Prime Kalbi</h4><span class="dish__price">25</span>
-              <p class="dish__desc">Richly marbled for exceptional tenderness, bone-in.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b07-prime-chuck-short-rib_6774d509-9b3b-4ea8-abe1-b37cb012f19a" target="_blank" rel="noopener" aria-label="Order Prime Chuck Short Rib on Toast (opens in a new tab)"><span class="dish__code">B07</span><h4 class="dish__name">Prime Chuck Short Rib</h4><span class="dish__price">18</span>
-              <p class="dish__desc">Beautifully marbled for rich, savory flavor and succulent juiciness.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b08-boneless-short-rib_2269aa1a-748b-4e0b-bf9a-e91ef4827f0e" target="_blank" rel="noopener" aria-label="Order Boneless Short Rib on Toast (opens in a new tab)"><span class="dish__code">B08</span><h4 class="dish__name">Boneless Short Rib</h4><span class="dish__price">18</span>
-              <p class="dish__desc">Tender, richly marbled, delivering a juicy bite.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b09-lean-black-pepper-steak_3833a30a-acd5-43ac-83b5-c3acc74798fc" target="_blank" rel="noopener" aria-label="Order Lean Black Pepper Steak on Toast (opens in a new tab)"><span class="dish__code">B09</span><h4 class="dish__name">Lean Black Pepper Steak</h4><span class="dish__price">16</span>
-              <p class="dish__desc">Juicy, flavorful steak with a robust, peppery finish.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b10-marbled-black-pepper-beef-brisket_1a9d67c1-21cd-40e3-8d0c-60e23d75b0d4" target="_blank" rel="noopener" aria-label="Order Marbled Black Pepper Beef Brisket on Toast (opens in a new tab)"><span class="dish__code">B10</span><h4 class="dish__name">Marbled Black Pepper Beef Brisket</h4><span class="dish__price">12</span>
-              <p class="dish__desc">Seasoned with aromatic black pepper for a bold, juicy and flavorful bite.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b11-thin-sliced-brisket-wrapped-enoki-mushrooms_0e47c38c-c7a2-47a1-8ea8-d6f9ed804fcf" target="_blank" rel="noopener" aria-label="Order Thin Sliced Brisket Wrapped Enoki on Toast (opens in a new tab)"><span class="dish__code">B11</span><h4 class="dish__name">Thin Sliced Brisket Wrapped Enoki<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">12</span>
-              <p class="dish__desc">Juicy, savory bite with a delicate, crisp finish.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b12-primethick-cut-beef-tongue_8d1b50c2-159e-420b-8eb1-1713de4afa73" target="_blank" rel="noopener" aria-label="Order Prime Thick-Cut Beef Tongue on Toast (opens in a new tab)"><span class="dish__code">B12</span><h4 class="dish__name">Prime Thick-Cut Beef Tongue</h4><span class="dish__price">32</span>
-              <p class="dish__desc">Juicy and springy with a rich texture.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          <div class="menu-group">
-            <h3>Pork</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-p01-thickcut-berkshire-pork-belly_2d636659-e1f8-4bd6-bd07-16e81b54bb91" target="_blank" rel="noopener" aria-label="Order Thick-Cut Berkshire Pork Belly on Toast (opens in a new tab)"><span class="dish__code">P01</span><h4 class="dish__name">Thick-Cut Berkshire Pork Belly</h4><span class="dish__price">12</span>
-              <p class="dish__desc">Richly marbled for exceptional juiciness, buttery tenderness.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-p02-kimchi-pork-belly_d6da8c0f-c239-4c9a-8311-0bcf450a714e" target="_blank" rel="noopener" aria-label="Order Kimchi Pork Belly on Toast (opens in a new tab)"><span class="dish__code">P02</span><h4 class="dish__name">Kimchi Pork Belly</h4><span class="dish__price">12</span>
-              <p class="dish__desc">Tender pork belly and flavorful kimchi come together for a rich, juicy bite with a bright, tangy finish.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-p03-berkshire-pork-jowel_f4961dd9-91b1-44db-929b-1466d0dfbfeb" target="_blank" rel="noopener" aria-label="Order Berkshire Pork Jowl on Toast (opens in a new tab)"><span class="dish__code">P03</span><h4 class="dish__name">Berkshire Pork Jowl<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">15</span>
-              <p class="dish__desc">Delicately marbled for juicy tenderness and a pleasantly crisp bite.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          </div>
-          <div>
-          <div class="menu-group">
-            <h3>Lamb</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-l01-lamb-chop-2pcs_5630df4c-548f-430d-89d2-93910e6b1d40" target="_blank" rel="noopener" aria-label="Order Lamb Chop (2 pcs) on Toast (opens in a new tab)"><span class="dish__code">L01</span><h4 class="dish__name">Lamb Chop (2 pcs)</h4><span class="dish__price">20</span>
-              <p class="dish__desc">American premium lamb, rich, juicy, and tender with bold, savory flavor.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-l02-boneless-lamb-ribs_dd67afcb-ff0c-4a36-b636-5af4837e16b1" target="_blank" rel="noopener" aria-label="Order Marinated Lamb Ribs on Toast (opens in a new tab)"><span class="dish__code">L02</span><h4 class="dish__name">Marinated Lamb Ribs<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">18</span>
-              <p class="dish__desc">Bone-in tender lamb ribs, offering rich, savory flavor, exceptional juiciness, and a succulent bite.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          <div class="menu-group">
-            <h3>Poultry</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-c01-spicy-chicken-thigh_cbf3fc4d-7165-4280-9f56-f0cf3d2d3e6d" target="_blank" rel="noopener" aria-label="Order Spicy Chicken Thigh on Toast (opens in a new tab)"><span class="dish__code">C01</span><h4 class="dish__name">Spicy Chicken Thigh</h4><span class="dish__price">12</span>
-              <p class="dish__desc">Marinated tender boneless chicken thigh with a touch of spice.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-c02-flavor-marinated-chicken-thigh_1cec112b-1fe9-457a-8ca3-544cc1cb2deb" target="_blank" rel="noopener" aria-label="Order Flavor Marinated Chicken Thigh on Toast (opens in a new tab)"><span class="dish__code">C02</span><h4 class="dish__name">Flavor Marinated Chicken Thigh</h4><span class="dish__price">12</span>
-              <p class="dish__desc">Aromatic, char-grilled flavor.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          <div class="menu-group">
-            <h3>Seafood</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-s01-shrimp_928e35eb-a825-4714-a1bb-5afca19eb9f8" target="_blank" rel="noopener" aria-label="Order Shrimp on Toast (opens in a new tab)"><span class="dish__code">S01</span><h4 class="dish__name">Shrimp</h4><span class="dish__price">8</span>
-              <p class="dish__desc">Plump and succulent.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-s02-buttered-scallop-in-the-shell1pcs-_76c3bda1-6eb5-425d-8c99-e2235883995f" target="_blank" rel="noopener" aria-label="Order Buttered Scallop in the Shell (1 pc) on Toast (opens in a new tab)"><span class="dish__code">S02</span><h4 class="dish__name">Buttered Scallop in the Shell (1 pc)</h4><span class="dish__price">10</span>
-              <p class="dish__desc">Grilled with butter to enhance the natural sweetness and tender texture.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          <div class="menu-group">
-            <h3>Vegetables</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v01-zucchini_97ccbd05-5aa2-4649-a741-2b457a20c31d" target="_blank" rel="noopener" aria-label="Order Zucchini on Toast (opens in a new tab)"><span class="dish__code">V01</span><h4 class="dish__name">Zucchini</h4><span class="dish__price">5</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v02-broccoli_2d8f766f-c85f-4a4e-8d37-83b25d4fdaa0" target="_blank" rel="noopener" aria-label="Order Broccoli on Toast (opens in a new tab)"><span class="dish__code">V02</span><h4 class="dish__name">Broccoli</h4><span class="dish__price">8</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v03-asparagus_e3410a60-0385-47f0-abad-9f0ed014332d" target="_blank" rel="noopener" aria-label="Order Asparagus on Toast (opens in a new tab)"><span class="dish__code">V03</span><h4 class="dish__name">Asparagus</h4><span class="dish__price">8</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v05-potato-and-sweet-potato-platter-_36ca6089-b796-4a5e-a126-e0a6739ae404" target="_blank" rel="noopener" aria-label="Order Potato and Sweet Potato Platter on Toast (opens in a new tab)"><span class="dish__code">V05</span><h4 class="dish__name">Potato and Sweet Potato Platter</h4><span class="dish__price">8</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v06-king-oyster-mushroom_2303be90-ef55-4d8f-abd1-64913c7c13d3" target="_blank" rel="noopener" aria-label="Order King Oyster Mushroom on Toast (opens in a new tab)"><span class="dish__code">V06</span><h4 class="dish__name">King Oyster Mushroom</h4><span class="dish__price">8</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v07-vegetable-assortment-_b1839633-d842-4376-a6d9-e4d852548770" target="_blank" rel="noopener" aria-label="Order Vegetable Assortment on Toast (opens in a new tab)"><span class="dish__code">V07</span><h4 class="dish__name">Vegetable Assortment<span class="mark mark--veg" title="Vegetarian"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span></h4><span class="dish__price">14</span>
-              <p class="dish__desc">Lettuce, pepper, garlic slice, carrot.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          <div class="menu-group">
-            <h3>Add-On</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v08-real-wasabi_c0280914-12a9-4930-80da-5bf15d263a45" target="_blank" rel="noopener" aria-label="Order Real Wasabi on Toast (opens in a new tab)"><span class="dish__code">V08</span><h4 class="dish__name">Real Wasabi</h4><span class="dish__price">2</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v09-pineapple-slice_1964e93a-d2cb-404f-b061-be1d43d755f1" target="_blank" rel="noopener" aria-label="Order Pineapple Slice on Toast (opens in a new tab)"><span class="dish__code">V09</span><h4 class="dish__name">Pineapple Slice</h4><span class="dish__price">2</span>
-              <p class="dish__desc">Grilled pineapple paired with meat creates a unique balance of smoky, sweet, and tangy flavors.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v10-nori_91073f3d-c591-4ffa-afb0-1c5c84fdb85e" target="_blank" rel="noopener" aria-label="Order Nori on Toast (opens in a new tab)"><span class="dish__code">V10</span><h4 class="dish__name">Nori</h4><span class="dish__price">2</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          </div>
-          <!-- /cms:grill -->
-        </div>
-        <div class="sauce-feature reveal">
-          <a href="images/photos/sauces.jpg" target="_blank" rel="noopener"><img src="images/photos/sauces-sm.jpg" alt="Guide to our dipping sauces and seasonings: sweet soy, fruit and ginger, savory chili seasoning, and ssamjang" loading="lazy" decoding="async" /></a>
-          <div>
-            <p class="eyebrow">At Your Table</p>
-            <h3>Our dipping sauces &amp; seasonings.</h3>
-            <p class="muted">Four ways to finish every bite, each matched to the cuts it suits best.</p>
-            <ul class="sauce-list">
-              <li><strong>Sweet Soy</strong><span>Sweet · savory · umami. With ribeye, filet mignon, beef tongue and A5 wagyu.</span></li>
-              <li><strong>Fruit &amp; Ginger Sauce</strong><span>Fruity · savory-sweet · aromatic. With beef, pork and marinated meats.</span></li>
-              <li><strong>Savory Chili Seasoning</strong><span>Smoky · nutty · gently spicy. With pork belly, pork jowl, lamb and short rib.</span></li>
-              <li><strong>Ssamjang</strong><span>Rich · savory · bold. For richer cuts and lettuce wraps.</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-section" id="kitchen" aria-labelledby="kitchen-title">
-      <div class="wrap">
-        <div class="menu-section__head reveal">
-          <div>
-            <p class="eyebrow">Dinner</p>
-            <h2 class="title" id="kitchen-title">From the <em>kitchen.</em></h2>
-          </div>
-          <p><!-- cms:kitchen-intro -->Small plates, stone pots, rice and noodles to round out the grill.<!-- /cms:kitchen-intro --></p>
-        </div>
-        <div class="menu-photos reveal">
-          <figure><img src="images/photos/mashed-potato-sm.jpg" alt="BBQLAND mashed potato topped with crisp potato chips" loading="lazy" decoding="async" /><figcaption>A03 · BBQLAND Mashed Potato</figcaption></figure>
-          <figure><img src="images/photos/beef-tartare-sm.jpg" alt="Beef tartar topped with an egg yolk" loading="lazy" decoding="async" /><figcaption>A05 · Beef Tartar</figcaption></figure>
-          <figure><img src="images/photos/fried-tofu-sm.jpg" alt="Shichimi fried tofu with dipping sauce" loading="lazy" decoding="async" /><figcaption>A16 · Shichimi Fried Tofu</figcaption></figure>
-        </div>
-        <div class="menu-cols">
-          <!-- cms:kitchen -->
-          <div>
-          <div class="menu-group">
-            <h3>Appetizers</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a01-signature-kimchi_9006869d-6f94-4c6e-8151-beb1a8f89c99" target="_blank" rel="noopener" aria-label="Order Signature Kimchi on Toast (opens in a new tab)"><span class="dish__code">A01</span><h4 class="dish__name">Signature Kimchi<span class="mark mark--veg" title="Vegetarian"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span><span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">8<small>small 4</small></span>
-              <p class="dish__desc">Sweet, spicy and tangy.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a02-gyeranjjim-korean-egg-souffle_6a60d130-aca1-4d6a-b284-9c1a25b36261" target="_blank" rel="noopener" aria-label="Order Gyeran-jjim (Korean Egg Soufflé) on Toast (opens in a new tab)"><span class="dish__code">A02</span><h4 class="dish__name">Gyeran-jjim (Korean Egg Soufflé)<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">8</span>
-              <p class="dish__desc">Fluffy steamed egg custard with scallions and sesame oil.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a03-bbqland-meshed-potato_3fc90078-f6a0-4112-bbe6-35c9c958bc67" target="_blank" rel="noopener" aria-label="Order BBQLAND Mashed Potato on Toast (opens in a new tab)"><span class="dish__code">A03</span><h4 class="dish__name">BBQLAND Mashed Potato<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">12</span>
-              <p class="dish__desc">Classic flavors with a crunch.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a05-beef-tartar_f2315d6e-a8b8-4247-b3d9-87b45a8dc0bb" target="_blank" rel="noopener" aria-label="Order Beef Tartar on Toast (opens in a new tab)"><span class="dish__code">A05</span><h4 class="dish__name">Beef Tartar</h4><span class="dish__price">16</span>
-              <p class="dish__desc">Classic with a twist.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a06-house-salad_65130ddd-0865-491d-b361-c463e919932b" target="_blank" rel="noopener" aria-label="Order House Salad on Toast (opens in a new tab)"><span class="dish__code">A06</span><h4 class="dish__name">House Salad<span class="mark mark--veg" title="Vegetarian"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span></h4><span class="dish__price">10</span>
-              <p class="dish__desc">Gem lettuce, red leaf lettuce, romaine with arugula and little red radishes.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a07-wasabi-octopus-tako-wasabi_4f5382e7-ba4c-430e-86aa-cc073ba8f1bc" target="_blank" rel="noopener" aria-label="Order Wasabi Octopus (Tako Wasabi) on Toast (opens in a new tab)"><span class="dish__code">A07</span><h4 class="dish__name">Wasabi Octopus (Tako Wasabi)</h4><span class="dish__price">8</span>
-              <p class="dish__desc">Chilled and sharp.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a08-blistered-shishitos_bb782f58-8211-4848-ad18-04efe1ed85da" target="_blank" rel="noopener" aria-label="Order Blistered Shishitos on Toast (opens in a new tab)"><span class="dish__code">A08</span><h4 class="dish__name">Blistered Shishitos<span class="mark mark--veg" title="Vegetarian"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span></h4><span class="dish__price">7</span>
-              <p class="dish__desc">Smoky and mild.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a09-edamame_095037f2-0b33-4104-a26f-e2cbcb968469" target="_blank" rel="noopener" aria-label="Order Edamame on Toast (opens in a new tab)"><span class="dish__code">A09</span><h4 class="dish__name">Edamame<span class="mark mark--veg" title="Vegetarian"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span></h4><span class="dish__price">5</span>
-              <p class="dish__desc">Classic, lightly salted.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a10-crisp-kelp-salad_b443f3c6-8242-45f1-8b2c-17550c251410" target="_blank" rel="noopener" aria-label="Order Crisp Kelp Salad on Toast (opens in a new tab)"><span class="dish__code">A10</span><h4 class="dish__name">Crisp Kelp Salad</h4><span class="dish__price">5</span>
-              <p class="dish__desc">Briny and refreshing.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a11-pickled-daikon_fbc96084-017c-467a-b048-e7baae99f8cf" target="_blank" rel="noopener" aria-label="Order Pickled Daikon on Toast (opens in a new tab)"><span class="dish__code">A11</span><h4 class="dish__name">Pickled Daikon<span class="mark mark--veg" title="Vegetarian"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span></h4><span class="dish__price">5</span>
-              <p class="dish__desc">Tangy and crisp.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a12-chilled-buckwheat-noodles_de5adc71-b015-4f5e-a58e-dc1de53853be" target="_blank" rel="noopener" aria-label="Order Chilled Buckwheat Noodles on Toast (opens in a new tab)"><span class="dish__code">A12</span><h4 class="dish__name">Chilled Buckwheat Noodles<span class="mark mark--veg" title="Vegetarian"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span><span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">5</span>
-              <p class="dish__desc">Chilled soba noodles served in a refreshing broth with crisp seasonal vegetables.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          <div class="menu-group">
-            <h3>Fried Bites</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a13-bbqland-karaage_5184bb55-14be-4df2-a705-a378ad5eaf18" target="_blank" rel="noopener" aria-label="Order BBQLAND Karaage on Toast (opens in a new tab)"><span class="dish__code">A13</span><h4 class="dish__name">BBQLAND Karaage</h4><span class="dish__price">12</span>
-              <p class="dish__desc">Fried chicken with a savory crunch.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a15-fried-chicken-wings-6pcs6_a42c6343-282d-45c5-b036-2459b112a376" target="_blank" rel="noopener" aria-label="Order Fried Chicken Wings (6 pcs) on Toast (opens in a new tab)"><span class="dish__code">A15</span><h4 class="dish__name">Fried Chicken Wings (6 pcs)<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">12</span>
-              <p class="dish__desc">Crispy and savory with aromatic bay leaf.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a16-shichimi-fried-tofu_790937cc-6249-4cd9-9463-058a92c4dec3" target="_blank" rel="noopener" aria-label="Order Shichimi Fried Tofu on Toast (opens in a new tab)"><span class="dish__code">A16</span><h4 class="dish__name">Shichimi Fried Tofu<span class="mark mark--veg" title="Vegetarian"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span></h4><span class="dish__price">12</span>
-              <p class="dish__desc">Silken center with a kick.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-a17-kuroshio-mackerel_953635d8-1ffa-4170-8a68-03ec0550c542" target="_blank" rel="noopener" aria-label="Order Kuroshio Mackerel on Toast (opens in a new tab)"><span class="dish__code">A17</span><h4 class="dish__name">Kuroshio Mackerel</h4><span class="dish__price">8</span>
-              <p class="dish__desc">Bold, umami-rich.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          </div>
-          <div>
-          <div class="menu-group">
-            <h3>Rice &amp; Noodles</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f01-beef-don-gyudondon_c05ca8be-1fb6-448b-a0c6-2983567f2f7a" target="_blank" rel="noopener" aria-label="Order Beef Don (Gyudon) on Toast (opens in a new tab)"><span class="dish__code">F01</span><h4 class="dish__name">Beef Don (Gyudon)</h4><span class="dish__price">12</span>
-              <p class="dish__desc">Tender sliced beef and sweet onions simmered in sauce, served over rice.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f02-korean-cold-noodles-naengmyeon_577982d4-1e66-4d2b-899d-52d3e73448f1" target="_blank" rel="noopener" aria-label="Order Korean Cold Noodles (Naengmyeon) on Toast (opens in a new tab)"><span class="dish__code">F02</span><h4 class="dish__name">Korean Cold Noodles (Naengmyeon)<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">12</span>
-              <p class="dish__desc">Chewy noodles in a chilled sweet and savory broth.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f03-scallion-oil-soba-noodles_282b14fd-4ee9-4368-b290-c0aeff66d9f2" target="_blank" rel="noopener" aria-label="Order Scallion Oil Soba Noodles on Toast (opens in a new tab)"><span class="dish__code">F03</span><h4 class="dish__name">Scallion Oil Soba Noodles<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">12</span>
-              <p class="dish__desc">Chewy buckwheat noodles tossed in fragrant, slow-rendered scallion oil.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f05-garden-veggie-donburi_f33d97b1-7088-4d6b-a506-39fc63e24a06" target="_blank" rel="noopener" aria-label="Order Garden Veggie Donburi on Toast (opens in a new tab)"><span class="dish__code">F05</span><h4 class="dish__name">Garden Veggie Donburi<span class="mark mark--veg" title="Vegetarian"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 13C3 7 7 3 13 3c0 6-4 10-10 10z"/><path d="M3 13l6-6"/></svg><span class="sr-only">Vegetarian</span></span></h4><span class="dish__price">13</span>
-              <p class="dish__desc">Assorted vegetable stir-fry over rice.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f06-wagyu-fried-rice_83dbddb1-e1b0-445b-8276-be45809c3a7f" target="_blank" rel="noopener" aria-label="Order Wagyu Fried Rice on Toast (opens in a new tab)"><span class="dish__code">F06</span><h4 class="dish__name">Wagyu Fried Rice</h4><span class="dish__price">15</span>
-              <p class="dish__desc">Fragrant, wok-tossed rice infused with buttery, melt-in-your-mouth wagyu beef.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f07-yakiniku-dondon_1f1c940d-f900-4450-b28f-b2da8a8598a8" target="_blank" rel="noopener" aria-label="Order Yakiniku Don on Toast (opens in a new tab)"><span class="dish__code">F07</span><h4 class="dish__name">Yakiniku Don</h4><span class="dish__price">16</span>
-              <p class="dish__desc">Tender grilled meat served over rice, garnished with avocado and crab roe.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f08-cheesy-beef-ishiyaki_e6e0120e-c02c-40df-96ff-0319849f7f4d" target="_blank" rel="noopener" aria-label="Order Cheesy Beef Ishiyaki on Toast (opens in a new tab)"><span class="dish__code">F08</span><h4 class="dish__name">Cheesy Beef Ishiyaki<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">16</span>
-              <p class="dish__desc">Sizzling, tender beef with gooey, melted cheese over rice.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          <div class="menu-group">
-            <h3>Stone Pot Soup</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-t01-spicy-tofu-stew-soondubu-jjigae_2c7fd723-d154-47fa-91cb-b61e1a50947d" target="_blank" rel="noopener" aria-label="Order Spicy Tofu Stew (Soondubu Jjigae) on Toast (opens in a new tab)"><span class="dish__code">T01</span><h4 class="dish__name">Spicy Tofu Stew (Soondubu Jjigae)<span class="mark" title="Chef's recommendation"><span class="sr-only">Chef's recommendation</span></span></h4><span class="dish__price">7</span>
-              <p class="dish__desc">Spicy and comforting.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-t02-spicy-beef-soup-yukgaejang_49ba0ce4-b8dd-46a5-9ff8-8a3e93e24589" target="_blank" rel="noopener" aria-label="Order Spicy Beef Soup (Yukgaejang) on Toast (opens in a new tab)"><span class="dish__code">T02</span><h4 class="dish__name">Spicy Beef Soup (Yukgaejang)</h4><span class="dish__price">8</span>
-              <p class="dish__desc">Rich and fiery.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-t03-miso-soup_15d964f6-69df-41a3-954a-000587674549" target="_blank" rel="noopener" aria-label="Order Miso Soup on Toast (opens in a new tab)"><span class="dish__code">T03</span><h4 class="dish__name">Miso Soup</h4><span class="dish__price">5</span>
-              <p class="dish__desc">Rich umami broth.</p><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          <div class="menu-group">
-            <h3>Add-On</h3>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f09-soft-boiled-egg_9fd96695-2613-4514-887a-a825e42cfd51" target="_blank" rel="noopener" aria-label="Order Soft-Boiled Egg on Toast (opens in a new tab)"><span class="dish__code">F09</span><h4 class="dish__name">Soft-Boiled Egg</h4><span class="dish__price">2</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f10-hard-boiled-egg_de4b0dac-cee1-4493-863d-eedf3a5fb54c" target="_blank" rel="noopener" aria-label="Order Hard-Boiled Egg on Toast (opens in a new tab)"><span class="dish__code">F10</span><h4 class="dish__name">Hard-Boiled Egg</h4><span class="dish__price">2</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-            <a class="dish dish--order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f11-steam-rice_79d2d3bd-1744-40e8-b68f-37ef1d7fca7c" target="_blank" rel="noopener" aria-label="Order Steamed Rice on Toast (opens in a new tab)"><span class="dish__code">F11</span><h4 class="dish__name">Steamed Rice</h4><span class="dish__price">2</span><span class="dish__order" aria-hidden="true">Order ↗</span></a>
-          </div>
-          </div>
-          <!-- /cms:kitchen -->
-        </div>
-      </div>
-    </section>
-
-    <section class="menu-section" id="sets" aria-labelledby="sets-title">
-      <div class="wrap">
-        <div class="menu-section__head reveal">
-          <div>
-            <p class="eyebrow">To Share</p>
-            <h2 class="title" id="sets-title">Signature <em>sets.</em></h2>
-          </div>
-          <p><!-- cms:sets-intro -->Curated grill favorites and kitchen dishes, about 20% less than ordering individually.<!-- /cms:sets-intro --></p>
-        </div>
-        <figure class="set-hero reveal"><img src="images/photos/set-spread.jpg" srcset="images/photos/set-spread-sm.jpg 960w, images/photos/set-spread.jpg 1448w" sizes="100vw" alt="A signature set laid out around the grill" loading="lazy" decoding="async" /></figure>
-        <div class="set-cards">
-          <!-- cms:sets -->
-          <article class="set-card reveal" style="--d: 0.00s">
-            <div class="set-card__top"><h3>Meat Lover <small>for 2</small></h3><span class="set-card__price">$90</span></div>
-            <div class="set-card__cols">
-              <div><h4>For the Grill</h4><ul><li>Whole-Cut Prime Filet Mignon</li><li>Thin Sliced Brisket Wrapped Enoki</li><li>Boneless Short Rib</li><li>Lamb Chop</li><li>Spicy Chicken Thigh</li><li>Assorted Vegetables</li></ul></div>
-              <div><h4>From the Kitchen</h4><ul><li>Salad for Two</li><li>Spicy Beef Soup</li><li>Signature Kimchi</li><li>Pickled Daikon</li><li>BBQLAND Karaage</li><li>Sweet Red Bean with Mochi Drops for Two</li></ul></div>
-            </div>
-            <a class="link set-card__order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-meat-lover-for-2-people_6d58b1bb-cd62-4736-81f1-796aec444a28" target="_blank" rel="noopener">Order this set on Toast <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-          </article>
-          <article class="set-card reveal" style="--d: 0.06s">
-            <div class="set-card__top"><h3>Chef's Selection <small>for 2</small></h3><span class="set-card__price">$80</span></div>
-            <div class="set-card__cols">
-              <div><h4>For the Grill</h4><ul><li>Whole-Cut Prime Filet Mignon</li><li>Shrimp</li><li>Marbled Black Pepper Beef Brisket</li><li>Thick-Cut Berkshire Pork Belly</li><li>Assorted Vegetables</li></ul></div>
-              <div><h4>From the Kitchen</h4><ul><li>Salad for Two</li><li>Spicy Tofu Soup</li><li>Signature Kimchi</li><li>Edamame</li><li>Shichimi Fried Tofu</li><li>Chilled Buckwheat Noodles for Two</li><li>Sweet Red Bean with Mochi Drops for Two</li></ul></div>
-            </div>
-            <a class="link set-card__order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-chefs-selection-for-2-people_4f6bcc3d-a61c-4136-b66a-71e8c3c99b65" target="_blank" rel="noopener">Order this set on Toast <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-          </article>
-          <article class="set-card reveal" style="--d: 0.12s">
-            <div class="set-card__top"><h3>Meat Lover <small>for 4</small></h3><span class="set-card__price">$198</span></div>
-            <div class="set-card__cols">
-              <div><h4>For the Grill</h4><ul><li>Beef Tongue</li><li>Prime Kalbi</li><li>Whole-Cut Prime Ribeye</li><li>Boneless Short Rib</li><li>Prime Chuck Short Rib</li><li>Lean Black Pepper Steak</li><li>Berkshire Pork Jowl</li><li>Buttered Scallop in the Shell</li><li>Assorted Vegetables</li></ul></div>
-              <div><h4>From the Kitchen</h4><ul><li>Salad for Four</li><li>Miso Soup</li><li>Signature Kimchi</li><li>Pickled Daikon</li><li>Korean Egg Soufflé</li><li>Fried Chicken Wings</li><li>Sweet Red Bean with Mochi Drops</li></ul></div>
-            </div>
-            <a class="link set-card__order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-meat-lover-for-4-people_81c9679f-417b-4829-9ec0-a933c1d2e34f" target="_blank" rel="noopener">Order this set on Toast <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-          </article>
-          <article class="set-card reveal" style="--d: 0.18s">
-            <div class="set-card__top"><h3>Chef's Selection <small>for 4</small></h3><span class="set-card__price">$168</span></div>
-            <div class="set-card__cols">
-              <div><h4>For the Grill</h4><ul><li>Whole-Cut Prime Ribeye</li><li>Shrimp</li><li>Marinated Prime Kalbi</li><li>Marbled Black Pepper Beef Brisket</li><li>Thick-Cut Berkshire Pork Belly</li><li>Flavor Marinated Chicken Thigh</li><li>Assorted Vegetables</li></ul></div>
-              <div><h4>From the Kitchen</h4><ul><li>Salad for Four</li><li>Miso Soup</li><li>Signature Kimchi</li><li>Korean Egg Soufflé</li><li>BBQLAND Mashed Potato</li><li>Kuroshio Mackerel</li><li>Chilled Buckwheat Noodles for Four</li><li>Sweet Red Bean with Mochi Drops for Four</li></ul></div>
-            </div>
-            <a class="link set-card__order" href="https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-chefs-selection-for-4-people_0ce564b4-3875-4d74-b3d0-32a29e5a75e2" target="_blank" rel="noopener">Order this set on Toast <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-          </article>
-          <!-- /cms:sets -->
+        <div class="printed__links">
+          <a class="link" href="menus/bbq-land-lunch-menu.pdf" target="_blank" rel="noopener">Lunch Menu PDF</a>
+          <a class="link" href="images/menus/lunch-menu-zh.jpg" target="_blank" rel="noopener">Lunch Menu in Chinese</a>
         </div>
       </div>
     </section>

@@ -397,6 +397,8 @@ h1, h2, h3, h4 { margin: 0; font-weight: 500; }
 .menu-nav a:hover { color: var(--ink); }
 .menu-nav a.is-active { color: var(--ink); border-color: var(--ink); }
 
+.menu-book-page { max-width: 920px; padding-top: clamp(24px, 5vw, 64px); scroll-margin-top: calc(var(--header-h) + 52px); }
+
 .menu-section { padding: clamp(72px, 9vw, 128px) 0 0; scroll-margin-top: calc(var(--header-h) + 60px); }
 .menu-section:last-of-type { padding-bottom: clamp(72px, 9vw, 128px); }
 .menu-section__head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 var(--gutter); align-items: end; margin-bottom: clamp(40px, 5vw, 64px); }
