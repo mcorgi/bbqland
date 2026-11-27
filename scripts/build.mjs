@@ -51,10 +51,10 @@ function validate({ lunch, grill, kitchen, sets, drinks, hours }) {
       });
     });
   });
-  [...lunch.combo.prices, ...(lunch.sets || [])].forEach(p => {
-    if (!isPrice(p.price)) errors.push(`Lunch → ${p.label || p.title}: price must be a number`);
-    if (p.was !== '' && p.was != null && !isPrice(p.was)) errors.push(`Lunch → ${p.label || p.title}: "was" price must be a number or empty`);
-  });
+  if (!lunch.summary?.trim()) errors.push('Lunch: enter the price and serving hours in the summary');
+  if (!lunch.image?.startsWith('/images/') || !existsSync(join(root, lunch.image))) {
+    errors.push('Lunch: upload a menu image');
+  }
   sets.sets.forEach(s => {
     if (!s.name) errors.push('Signature sets: a set has no name');
     if (!isPrice(s.price)) errors.push(`Signature sets → ${s.name}: price must be a number`);
@@ -79,7 +79,6 @@ if (errors.length) {
 
 const { lunch, grill, kitchen, sets, drinks, hours } = content;
 const REGIONS = {
-  'lunch-intro': () => R.esc(lunch.intro),
   'grill-intro': () => R.esc(grill.intro),
   'kitchen-intro': () => R.esc(kitchen.intro),
   'sets-intro': () => R.esc(sets.intro),

@@ -9,7 +9,7 @@ menu and hours from `content/*.json`.
 | Page         | File                | What's there |
 |--------------|---------------------|--------------|
 | Home         | `index.html`        | Grilling-video hero, Toast loyalty signup, visit & hours, menu highlights, build-your-own BBQ sets, our standard, inside BBQ Land, Instagram |
-| Menu         | `menu.html`         | English menu book PDF and page previews, lunch specials, drinks & dessert, and a link to order on Toast |
+| Menu         | `menu.html`         | English menu book PDF and page previews, all-you-can-eat lunch, drinks & dessert, and a link to order on Toast |
 | Reservations | `reservations.html` | Reserve online (Toast) or by phone, order for pickup, live hours, directions, map |
 | About        | `about.html`        | Story, motto, philosophy, our standard (brief Savenor's mention), the room |
 
@@ -57,8 +57,7 @@ the DecapBridge dashboard.
   re-export its food and set pages with
   `pdftoppm -f 2 -l 5 -r 180 -jpeg -jpegopt quality=88,optimize=y menus/bbq-land-menu-book-en.pdf images/menus/menu-book`.
   Update the BBQ set prices in `index.html` if they change in the book.
-- **Printed lunch menu:** replace the PDF and Chinese menu image linked in
-  the lunch section of `menu.html`.
+- **Lunch menu:** update the bilingual graphic and the price and serving hours in /admin.
 - **Instagram:** https://www.instagram.com/bbq_land_shrewsbury/
 
 ## File structure

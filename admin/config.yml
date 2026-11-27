@@ -51,46 +51,17 @@ collections:
     editor: { preview: true }
     files:
       - name: lunch
-        label: Lunch specials
+        label: All-you-can-eat lunch
         file: content/menu-lunch.json
         fields:
-          - &intro { label: Short introduction, name: intro, widget: text, hint: "The sentence under the section title" }
-          - label: Lunch grill combo
-            name: combo
-            widget: object
-            fields:
-              - { label: Badge, name: badge, widget: string, required: false, hint: "Small label on top, e.g. Soft opening special. Leave empty to hide." }
-              - { label: Title, name: title, widget: string }
-              - { label: Note, name: note, widget: text, required: false }
-              - label: Prices
-                name: prices
-                widget: list
-                summary: "{{fields.label}} · ${{fields.price}}"
-                fields:
-                  - { label: Label, name: label, widget: string, hint: "e.g. 2 grill items" }
-                  - { label: Price ($), name: price, widget: number, value_type: float, min: 0, step: 0.01 }
-                  - { label: Old price ($), name: was, widget: number, value_type: float, min: 0, step: 0.01, required: false, hint: "Shown crossed out. Leave empty for none." }
-              - label: Grill items to choose from
-                name: items
-                widget: list
-                field: { label: Item, name: item, widget: string }
-              - { label: Small print, name: footnote, widget: text, required: false }
-          - label: Soup and rice sets
-            name: sets
-            widget: list
-            summary: "{{fields.title}} · ${{fields.price}}"
-            fields:
-              - { label: Name, name: title, widget: string }
-              - { label: Price ($), name: price, widget: number, value_type: float, min: 0, step: 0.01 }
-              - { label: Old price ($), name: was, widget: number, value_type: float, min: 0, step: 0.01, required: false, hint: "Shown crossed out. Leave empty for none." }
-              - { label: Choose one of, name: choices, widget: string, required: false, hint: "e.g. Beef Don, Yakiniku Don or Wagyu Fried Rice" }
-              - { label: Served with, name: servedWith, widget: text }
+          - { label: Menu image, name: image, widget: image, choose_url: false }
+          - { label: Price and serving hours, name: summary, widget: string }
 
       - name: grill
         label: For the grill
         file: content/menu-grill.json
         fields:
-          - *intro
+          - &intro { label: Short introduction, name: intro, widget: text, hint: "The sentence under the section title" }
           - &dish_groups
             label: Categories
             name: groups

@@ -31,8 +31,7 @@ const menu = title => html(d => section(title, d.intro, `<div class="menu-cols">
 CMS.registerPreviewTemplate('grill', menu('For the <em>grill.</em>'));
 CMS.registerPreviewTemplate('kitchen', menu('From the <em>kitchen.</em>'));
 CMS.registerPreviewTemplate('drinks', menu('Something <em>sweet.</em>'));
-CMS.registerPreviewTemplate('lunch', html(d => section('Lunch <em>specials.</em>', d.intro,
-  `<div class="lunch on-dark">${R.lunchLines(d).join('\n')}</div>`)));
+CMS.registerPreviewTemplate('lunch', html(d => `<div class="wrap">${R.lunchLines(d).join('\n')}</div>`));
 CMS.registerPreviewTemplate('sets', html(d => section('Signature <em>sets.</em>', d.intro,
   `<div class="set-cards">${R.setCardLines(d.sets || []).join('\n')}</div>`,
   `<ul class="set-prices" style="max-width:420px;margin-bottom:32px">${R.setPriceLines(d.sets || []).join('')}</ul>`)));
