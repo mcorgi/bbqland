@@ -1,8 +1,8 @@
 {
-  "intro": "Fresh juices, yogurt shakes, hot teas and desserts. Beer, wine and soju are on the way once our liquor license comes through.",
+  "intro": "Explore the full dine-in drink menu for cocktails, beer, wine, sake and nonalcoholic drinks. Browse online drink selections and desserts below.",
   "groups": [
     {
-      "title": "Drinks",
+      "title": "Drinks for Online Ordering",
       "column": "left",
       "items": [
         {
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "title": "Yogurt Shakes",
+      "title": "Yogurt Shakes for Online Ordering",
       "column": "left",
       "items": [
         {
