@@ -1,5 +1,5 @@
 {
-  "intro": "Cocktails, draft beer, soju, sake, nonalcoholic drinks, Kis.O yogurt shakes and desserts.",
+  "intro": "Cocktails, Scotch whisky, beer, wine, soju, sake, nonalcoholic drinks and Kis.O yogurt shakes.",
   "groups": [
     {
       "column": "left",
@@ -233,6 +233,212 @@
           "vegetarian": false,
           "name": "Snow Maiden Sake 300 mL",
           "price": 22
+        }
+      ]
+    },
+    {
+      "column": "right",
+      "title": "Red Wine — Glass / Bottle",
+      "items": [
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Bruni Red Blend",
+          "price": 12,
+          "priceNote": "Bottle 44"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Murphy-Goode Pinot Noir",
+          "price": 12,
+          "priceNote": "Bottle 44"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Kendall-Jackson Cabernet Sauvignon",
+          "price": 14,
+          "priceNote": "Bottle 52"
+        }
+      ]
+    },
+    {
+      "column": "right",
+      "title": "White Wine — Glass / Bottle",
+      "items": [
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Kim Crawford Sauvignon Blanc",
+          "price": 13,
+          "priceNote": "Bottle 48"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Kendall-Jackson Chardonnay",
+          "price": 12,
+          "priceNote": "Bottle 44"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Rapido Pinot Grigio",
+          "price": 10,
+          "priceNote": "Bottle 36"
+        }
+      ]
+    },
+    {
+      "column": "right",
+      "title": "Juices & Hot Teas",
+      "items": [
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Fresh-Pressed Watermelon Juice",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Fresh-Pressed Orange Juice",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Plum Nectar",
+          "price": 4
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Hojicha (Hot)",
+          "price": 4
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Chrysanthemum Tea with Goji Berry (Hot)",
+          "price": 4
+        }
+      ]
+    },
+    {
+      "column": "right",
+      "title": "Sodas & Water",
+      "items": [
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Calpico Soda",
+          "price": 3.5
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Ramune Soda",
+          "price": 3.5,
+          "description": "Ask about flavors"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Saratoga Still Spring Water (Large)",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Saratoga Sparkling Spring Water (Large)",
+          "price": 7
+        }
+      ]
+    },
+    {
+      "column": "right",
+      "title": "Fountain Drinks",
+      "items": [
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Fountain Drinks",
+          "price": 4,
+          "description": "Coke, Diet Coke, Lemonade, Unsweetened Iced Tea, Ginger Ale, Sprite"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Shirley Temple or Roy Rogers",
+          "price": 4.5
+        }
+      ]
+    },
+    {
+      "column": "right",
+      "title": "Kis.O Yogurt Shakes",
+      "items": [
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Whole Avocado",
+          "price": 9
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Mango Avocado",
+          "price": 9
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Strawberry Jam Avocado",
+          "price": 9
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Strawberry & Blueberry with Barley Boba",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Green Grape with Water Chestnut Boba",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Banana & Dark Chocolate with Barley Boba",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Banana & Orange Peel with Peach Gum",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Sliced Mango with Water Chestnut Boba",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Fermented Rice with Water Chestnut Boba",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Lemon & Pineapple with Barley Boba",
+          "price": 7
         }
       ]
     }
