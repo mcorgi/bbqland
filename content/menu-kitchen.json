@@ -58,6 +58,76 @@
       ]
     },
     {
+      "column": "left",
+      "title": "Sides",
+      "items": [
+        {
+          "chefsPick": true,
+          "vegetarian": false,
+          "code": "S01",
+          "name": "Signature Kimchi",
+          "price": 8,
+          "description": "Sweet, spicy and tangy. Contains: Seafood"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "S02",
+          "name": "Signature Kimchi (Small)",
+          "price": 5,
+          "description": "Sweet, spicy and tangy. Contains: Seafood"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": true,
+          "code": "S03",
+          "name": "Marinated Cucumber",
+          "price": 8,
+          "description": "Sweet-sour and savory, pairs perfectly with grilled meat"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": true,
+          "code": "S04",
+          "name": "Blistered Shishitos",
+          "price": 7,
+          "description": "Smoky and Mild"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": true,
+          "code": "S05",
+          "name": "Japanese Seaweed Salad",
+          "price": 6,
+          "description": "Briny and Refreshing. Contains: Sesame"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": true,
+          "code": "S06",
+          "name": "Edamame",
+          "price": 5,
+          "description": "Classic, lightly salted"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": true,
+          "code": "S07",
+          "name": "Pickled Daikon",
+          "price": 5,
+          "description": "Tangy and Crisp. Contains: Wheat, Soy"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": true,
+          "code": "S08",
+          "name": "Cold Noodles",
+          "price": 5,
+          "description": "Chilled soba noodles served in a refreshing broth. Contains: Sesame"
+        }
+      ]
+    },
+    {
       "title": "Fried Bites",
       "column": "right",
       "items": [
@@ -183,78 +253,132 @@
       ]
     },
     {
-      "title": "Rice & Noodles",
-      "column": "right",
+      "title": "Mains",
+      "column": "left",
       "items": [
         {
           "code": "F01",
-          "name": "Beef Don (Gyudon)",
-          "price": 12,
+          "name": "Mala Grilled Sea Bass",
+          "price": 38,
           "priceNote": "",
-          "description": "Tender sliced beef and sweet onions simmered in sauce, served over rice.",
-          "chefsPick": false,
+          "description": "Mala-grilled sea bass with soybean sprouts, wood ear, lotus root, enoki, and rice cakes — topped with peanuts. Contains: Seafood, Peanut, Soy",
+          "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f01-beef-don-gyudondon_c05ca8be-1fb6-448b-a0c6-2983567f2f7a"
+          "toastUrl": ""
         },
         {
           "code": "F02",
-          "name": "Korean Cold Noodles (Naengmyeon)",
-          "price": 12,
+          "name": "Squid Ink Cuttlefish Dumplings",
+          "price": 20,
           "priceNote": "",
-          "description": "Chewy noodles in a chilled sweet and savory broth.",
+          "description": "Squid-ink wrappers filled with cuttlefish, pork, and chives — fresh, tender, and juicy. Contains: Seafood, Wheat, Soy",
           "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f02-korean-cold-noodles-naengmyeon_577982d4-1e66-4d2b-899d-52d3e73448f1"
+          "toastUrl": ""
         },
         {
           "code": "F03",
-          "name": "Scallion Oil Soba Noodles",
-          "price": 12,
+          "name": "Wagyu Fried Rice",
+          "price": 18,
           "priceNote": "",
-          "description": "Chewy buckwheat noodles tossed in fragrant, slow-rendered scallion oil.",
+          "description": "Fragrant, Wok-Tossed Rice Infused with Buttery, Melt-In-Your-Mouth Wagyu Beef. Contains: Egg, Wheat, Soy",
           "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f03-scallion-oil-soba-noodles_282b14fd-4ee9-4368-b290-c0aeff66d9f2"
+          "toastUrl": ""
         },
         {
           "code": "F05",
-          "name": "Garden Veggie Donburi",
-          "price": 13,
+          "name": "Salmon Fried Rice",
+          "price": 18,
           "priceNote": "",
-          "description": "Assorted vegetable stir-fry over rice.",
+          "description": "Salmon and egg fried rice, sprinkled with shiso and crumbled nori. Contains: Seafood, Wheat, Soy",
           "chefsPick": false,
-          "vegetarian": true,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f05-garden-veggie-donburi_f33d97b1-7088-4d6b-a506-39fc63e24a06"
+          "vegetarian": false,
+          "toastUrl": ""
         },
         {
           "code": "F06",
-          "name": "Wagyu Fried Rice",
-          "price": 15,
+          "name": "Fresh Shrimp Broth with Rice",
+          "price": 18,
           "priceNote": "",
-          "description": "Fragrant, wok-tossed rice infused with buttery, melt-in-your-mouth wagyu beef.",
+          "description": "Rice simmered in fresh shrimp broth, with shrimp, scallops, shiitake, diced squid, and diced pork. Contains: Seafood",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f06-wagyu-fried-rice_83dbddb1-e1b0-445b-8276-be45809c3a7f"
+          "toastUrl": ""
         },
         {
           "code": "F07",
-          "name": "Yakiniku Don",
+          "name": "Seafood Fried Rice",
           "price": 16,
           "priceNote": "",
-          "description": "Tender grilled meat served over rice, garnished with avocado and crab roe.",
+          "description": "Fried rice with shrimp, scallops, crab roe, and egg. Contains: Seafood, Egg",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f07-yakiniku-dondon_1f1c940d-f900-4450-b28f-b2da8a8598a8"
+          "toastUrl": ""
         },
         {
           "code": "F08",
-          "name": "Cheesy Beef Ishiyaki",
+          "name": "Yakiniku Don",
           "price": 16,
           "priceNote": "",
-          "description": "Sizzling, tender beef with gooey, melted cheese over rice.",
+          "description": "Tendered grilled meat served over rice, garnished with avocado and crab roe. Contains: Seafood, Wheat, Soy",
           "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f08-cheesy-beef-ishiyaki_e6e0120e-c02c-40df-96ff-0319849f7f4d"
+          "toastUrl": ""
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "F09",
+          "name": "Cheesy Beef Ishiyaki",
+          "price": 16,
+          "description": "Sizzling, Tender Beef with Gooey, Melted Cheese over rice. Contains: Egg, Wheat, Soy"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "F10",
+          "name": "Seafood Dough Drop Soup",
+          "price": 16,
+          "description": "Tender dough drops and mixed seafood simmered in fresh shrimp broth — savory, fragrant, and unforgettable. Contains: Seafood, Wheat, Soy"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "F11",
+          "name": "Gyudon",
+          "price": 12,
+          "description": "Tender sliced beef and sweet onions simmered in sauce, served over rice. Contains: Sesame, Seafood, Wheat, Soy"
+        }
+      ]
+    },
+    {
+      "column": "right",
+      "title": "Mains continued",
+      "items": [
+        {
+          "chefsPick": true,
+          "vegetarian": false,
+          "code": "F12",
+          "name": "Korean Cold Noodles (Naengmyeon)",
+          "price": 12,
+          "description": "Chewy noodle in chilled sweet and savory broth. Contains: Sesame, Egg"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "F15",
+          "name": "Scallion Oil Soba Noodles",
+          "price": 12,
+          "description": "Chewy Buck-Wheat Noodles Tossed in Fragrant, Slow-Rendered Scallion Oil. Contains: Seafood, Wheat, Soy"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "F19",
+          "name": "Bone-in Beef Noodle Soup",
+          "price": 16,
+          "description": "Noodles served in a rich beef bone broth."
         }
       ]
     },
@@ -264,33 +388,41 @@
       "items": [
         {
           "code": "T01",
-          "name": "Spicy Tofu Stew (Soondubu Jjigae)",
-          "price": 7,
+          "name": "Oxtail Soup (Halal) Limited",
+          "price": 16,
           "priceNote": "",
-          "description": "Spicy and comforting.",
+          "description": "Premium oxtail and apple, slow-steamed for four hours — clear, sweet, fresh, and fragrant",
           "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-t01-spicy-tofu-stew-soondubu-jjigae_2c7fd723-d154-47fa-91cb-b61e1a50947d"
+          "toastUrl": ""
         },
         {
           "code": "T02",
-          "name": "Spicy Beef Soup (Yukgaejang)",
+          "name": "Spicy Tofu Stew (Soondubu Jjigae)",
           "price": 8,
           "priceNote": "",
-          "description": "Rich and fiery.",
-          "chefsPick": false,
+          "description": "Spicy and Comforting. Contains: Seafood, Egg, Soy",
+          "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-t02-spicy-beef-soup-yukgaejang_49ba0ce4-b8dd-46a5-9ff8-8a3e93e24589"
+          "toastUrl": ""
         },
         {
           "code": "T03",
-          "name": "Miso Soup",
-          "price": 5,
+          "name": "Spicy Beef Soup (Yukgaejang)",
+          "price": 8,
           "priceNote": "",
-          "description": "Rich umami broth.",
+          "description": "Rich and Fiery. Contains: Wheat, Soy",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-t03-miso-soup_15d964f6-69df-41a3-954a-000587674549"
+          "toastUrl": ""
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "T05",
+          "name": "Miso Soup",
+          "price": 6,
+          "description": "Rich Umami broth. Contains: Seafood, Wheat, Soy"
         }
       ]
     },
@@ -299,34 +431,34 @@
       "column": "right",
       "items": [
         {
-          "code": "F09",
-          "name": "Soft-Boiled Egg",
+          "code": "F16",
+          "name": "Soft Boiled Egg",
           "price": 2,
           "priceNote": "",
-          "description": "",
+          "description": "Contains: Egg, Wheat, Soy",
           "chefsPick": false,
-          "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f09-soft-boiled-egg_9fd96695-2613-4514-887a-a825e42cfd51"
+          "vegetarian": true,
+          "toastUrl": ""
         },
         {
-          "code": "F10",
-          "name": "Hard-Boiled Egg",
+          "code": "F17",
+          "name": "Hard Boiled Egg",
           "price": 2,
           "priceNote": "",
-          "description": "",
+          "description": "Contains: Egg",
           "chefsPick": false,
-          "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f10-hard-boiled-egg_de4b0dac-cee1-4493-863d-eedf3a5fb54c"
+          "vegetarian": true,
+          "toastUrl": ""
         },
         {
-          "code": "F11",
-          "name": "Steamed Rice",
+          "code": "F18",
+          "name": "Steam Rice",
           "price": 2,
           "priceNote": "",
           "description": "",
           "chefsPick": false,
-          "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-f11-steam-rice_79d2d3bd-1744-40e8-b68f-37ef1d7fca7c"
+          "vegetarian": true,
+          "toastUrl": ""
         }
       ]
     }
