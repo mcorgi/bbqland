@@ -1,5 +1,5 @@
 {
-  "intro": "Cocktails, Scotch whisky, beer, wine, soju, sake, nonalcoholic drinks and Kis.O yogurt shakes.",
+  "intro": "Cocktails, shots & bombs, frozen mocktails, beer, wine, sake, soju, soft drinks and Kis.O yogurt shakes.",
   "groups": [
     {
       "column": "left",
@@ -10,7 +10,7 @@
           "vegetarian": false,
           "name": "Lychee Blush",
           "price": 15,
-          "description": "Vodka, lychee purée, house hibiscus, lemon"
+          "description": "Haku Vodka, lychee purée, house hibiscus, lemon"
         },
         {
           "chefsPick": false,
@@ -58,7 +58,7 @@
           "chefsPick": false,
           "vegetarian": false,
           "name": "Plum Lucky",
-          "price": 14,
+          "price": 12.04,
           "description": "Japanese plum wine, dry sparkling wine, club soda"
         },
         {
@@ -79,19 +79,70 @@
     },
     {
       "column": "left",
-      "title": "Scotch Whisky — 1.5 oz Pours",
+      "title": "Shots & Bombs",
       "items": [
         {
           "chefsPick": false,
           "vegetarian": false,
-          "name": "Johnnie Walker Black Label",
-          "price": 12
+          "name": "Lychee Snow",
+          "price": 7,
+          "description": "Lychee soju, Calpico, vanilla vodka"
         },
         {
           "chefsPick": false,
           "vegetarian": false,
-          "name": "Johnnie Walker Blue Label",
-          "price": 35
+          "name": "Orchard Sour",
+          "price": 7,
+          "description": "Green apple soju, Korean pear, yuzu"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Fire Melon",
+          "price": 8,
+          "description": "Blanco tequila, watermelon, lime, chili salt"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Melon Bar",
+          "price": 8,
+          "description": "Midori, Calpico, original soju"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Peach Ring",
+          "price": 7,
+          "description": "Peach soju, peach schnapps, vodka, lemon"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Green Tea Shot",
+          "price": 8,
+          "description": "Jameson, peach schnapps, citrus, Sprite"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "White Tea Shot",
+          "price": 8,
+          "description": "Vodka, peach schnapps, citrus, Sprite"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Sake Bomb",
+          "price": 9,
+          "description": "Junmai Ginjo sake with Sapporo draft"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Soju Bomb",
+          "price": 9,
+          "description": "Original soju with Sapporo draft"
         }
       ]
     },
