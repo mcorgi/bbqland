@@ -148,7 +148,7 @@
     },
     {
       "column": "left",
-      "title": "Draft Beer — 16 oz / 60 oz Pitcher",
+      "title": "Beer & Wine — Draft Beer (16 oz / 60 oz pitcher)",
       "items": [
         {
           "chefsPick": false,
@@ -188,6 +188,24 @@
         {
           "chefsPick": false,
           "vegetarian": false,
+          "name": "Sapporo Silver · 22 oz can",
+          "price": 10
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Asahi Super Dry · bottle",
+          "price": 7
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "name": "Bud Light · bottle",
+          "price": 5
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
           "name": "Michelob Ultra",
           "price": 6
         },
@@ -212,13 +230,7 @@
         {
           "chefsPick": false,
           "vegetarian": false,
-          "name": "Sapporo Silver 22 oz Can",
-          "price": 10
-        },
-        {
-          "chefsPick": false,
-          "vegetarian": false,
-          "name": "Guinness Draught Can",
+          "name": "Guinness Draught · can",
           "price": 8
         },
         {
@@ -226,64 +238,39 @@
           "vegetarian": false,
           "name": "Angry Orchard Hard Cider",
           "price": 7
-        },
-        {
-          "chefsPick": false,
-          "vegetarian": false,
-          "name": "Asahi Super Dry Bottle",
-          "price": 7
         }
       ]
     },
     {
       "column": "left",
-      "title": "Seltzers & Teas",
+      "title": "Seltzers & Teas (Ask servers for flavors)",
       "items": [
         {
           "chefsPick": false,
           "vegetarian": false,
           "name": "High Noon",
           "price": 8,
-          "description": "Watermelon or pineapple"
+          "description": ""
         },
         {
           "chefsPick": false,
           "vegetarian": false,
           "name": "Surfside Vodka Tea",
           "price": 8,
-          "description": "Iced tea, raspberry or peach"
+          "description": ""
         }
       ]
     },
     {
       "column": "left",
-      "title": "Soju & Sake",
+      "title": "Sake & Soju — Sake",
       "items": [
         {
           "chefsPick": false,
           "vegetarian": false,
-          "name": "Soonhari Soju",
-          "price": 15,
-          "description": "Strawberry, lychee, apple or yogurt"
-        },
-        {
-          "chefsPick": false,
-          "vegetarian": false,
-          "name": "Jinro Soju",
-          "price": 16,
-          "description": "Plum, peach or green apple"
-        },
-        {
-          "chefsPick": false,
-          "vegetarian": false,
-          "name": "Hakutsuru Junmai Ginjo 300 mL",
-          "price": 18
-        },
-        {
-          "chefsPick": false,
-          "vegetarian": false,
-          "name": "Snow Maiden Sake 300 mL",
-          "price": 22
+          "name": "Hakutsuru Excellent Junmai",
+          "price": 9,
+          "description": "HOT or COLD · 6 oz"
         }
       ]
     },
@@ -343,7 +330,7 @@
     },
     {
       "column": "right",
-      "title": "Juices & Hot Teas",
+      "title": "Soft Drinks — Juices & Hot Teas",
       "items": [
         {
           "chefsPick": false,
@@ -360,19 +347,13 @@
         {
           "chefsPick": false,
           "vegetarian": false,
-          "name": "Plum Nectar",
+          "name": "Hojicha · Hot",
           "price": 4
         },
         {
           "chefsPick": false,
           "vegetarian": false,
-          "name": "Hojicha (Hot)",
-          "price": 4
-        },
-        {
-          "chefsPick": false,
-          "vegetarian": false,
-          "name": "Chrysanthemum Tea with Goji Berry (Hot)",
+          "name": "Chrysanthemum & Goji Berry",
           "price": 4
         }
       ]
@@ -385,33 +366,27 @@
           "chefsPick": false,
           "vegetarian": false,
           "name": "Calpico Soda",
-          "price": 3.5
+          "price": 4
         },
         {
           "chefsPick": false,
           "vegetarian": false,
-          "name": "Ramune Soda",
-          "price": 3.5,
-          "description": "Ask about flavors"
+          "name": "Ramune · Ask for flavors",
+          "price": 4,
+          "description": ""
         },
         {
           "chefsPick": false,
           "vegetarian": false,
-          "name": "Saratoga Still Spring Water (Large)",
+          "name": "Saratoga Still · Large",
           "price": 7
         },
         {
           "chefsPick": false,
           "vegetarian": false,
-          "name": "Saratoga Sparkling Spring Water (Large)",
+          "name": "Saratoga Sparkling · Large",
           "price": 7
-        }
-      ]
-    },
-    {
-      "column": "right",
-      "title": "Fountain Drinks",
-      "items": [
+        },
         {
           "chefsPick": false,
           "vegetarian": false,
