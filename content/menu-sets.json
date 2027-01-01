@@ -1,100 +1,64 @@
 {
-  "intro": "Curated grill favorites and kitchen dishes, about 20% less than ordering individually.",
+  "intro": "Each price covers the whole set. Every set includes steamed white rice. Sets for 2 or more also include complimentary salad and assorted vegetables. Add Cold Noodles to Your Set +$4 per order. Pick your dishes — SOUPS: Spicy Tofu Stew; Spicy Beef Soup; Miso Soup. SIDES (Group A): Japanese Seaweed Salad; Signature Kimchi; Cucumber Salad; Pickled Daikon; Edamame; Blistered Shishitos. APPETIZERS (Group B): Korean Egg Soufflé; Taiwanese Salt & Pepper Chicken; Shichimi Fried Tofu; French Fries; Shrimp Tempura; Fried Chicken Wing; BBQLAND Mashed Potato; Kuroshio Mackerel; Mushroom Trio; Seafood & Scallion Pancake; Pan-Seared Dumpling; Drunkard's Peanuts. PRIME GRILL: Prime Filet Mignon; Prime Ribeye; Bone-In Porterhouse Steak (Halal); Beef Tongue; Prime Kalbi or Marinated Kalbi; American Wagyu Boneless Short Rib. CHOICE GRILL: Lamb Chop (1 piece); Marbled Black Pepper Beef Brisket; Thick-Cut Berkshire Pork Belly; Lean Black Pepper Steak; Savory Beef Tips; Beef Rib Cubes; Thin-Sliced Brisket Wrapped Enoki Mushrooms; Foil-Wrapped Salmon; Squid; Buttered Scallop; Shrimp; Kimchi Pork Belly; Pork Jowl; Flavor Marinated Chicken Thigh; Spicy Chicken Thigh.",
   "sets": [
     {
-      "name": "Meat Lover",
-      "size": "for 2",
-      "price": 90,
+      "name": "Build Your Own BBQ Set",
+      "size": "1 guest",
+      "price": 45,
       "grill": [
-        "Whole-Cut Prime Filet Mignon",
-        "Thin Sliced Brisket Wrapped Enoki",
-        "Boneless Short Rib",
-        "Lamb Chop",
-        "Spicy Chicken Thigh",
-        "Assorted Vegetables"
+        "1 Prime Grill only"
       ],
       "kitchen": [
-        "Salad for Two",
-        "Spicy Beef Soup",
-        "Signature Kimchi",
-        "Pickled Daikon",
-        "BBQLAND Karaage",
-        "Sweet Red Bean with Mochi Drops for Two"
+        "1 soup · 1 side · 1 appetizer · Steamed white rice"
       ],
-      "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-meat-lover-for-2-people_6d58b1bb-cd62-4736-81f1-796aec444a28"
+      "toastUrl": ""
     },
     {
-      "name": "Chef's Selection",
-      "size": "for 2",
-      "price": 80,
+      "name": "Build Your Own BBQ Set",
+      "size": "2 guests",
+      "price": 95,
       "grill": [
-        "Whole-Cut Prime Filet Mignon",
-        "Shrimp",
-        "Marbled Black Pepper Beef Brisket",
-        "Thick-Cut Berkshire Pork Belly",
-        "Assorted Vegetables"
+        "1 Prime Grill + 2 Choice Grill"
       ],
       "kitchen": [
-        "Salad for Two",
-        "Spicy Tofu Soup",
-        "Signature Kimchi",
-        "Edamame",
-        "Shichimi Fried Tofu",
-        "Chilled Buckwheat Noodles for Two",
-        "Sweet Red Bean with Mochi Drops for Two"
+        "2 soups · 2 sides · 2 appetizers · Steamed white rice · Complimentary salad and assorted vegetables"
       ],
-      "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-chefs-selection-for-2-people_4f6bcc3d-a61c-4136-b66a-71e8c3c99b65"
+      "toastUrl": ""
     },
     {
-      "name": "Meat Lover",
-      "size": "for 4",
-      "price": 198,
+      "name": "Build Your Own BBQ Set",
+      "size": "3 guests",
+      "price": 150,
       "grill": [
-        "Beef Tongue",
-        "Prime Kalbi",
-        "Whole-Cut Prime Ribeye",
-        "Boneless Short Rib",
-        "Prime Chuck Short Rib",
-        "Lean Black Pepper Steak",
-        "Berkshire Pork Jowl",
-        "Buttered Scallop in the Shell",
-        "Assorted Vegetables"
+        "2 Prime Grill + 3 Choice Grill"
       ],
       "kitchen": [
-        "Salad for Four",
-        "Miso Soup",
-        "Signature Kimchi",
-        "Pickled Daikon",
-        "Korean Egg Soufflé",
-        "Fried Chicken Wings",
-        "Sweet Red Bean with Mochi Drops"
+        "3 soups · 3 sides · 2 appetizers · Steamed white rice · Complimentary salad and assorted vegetables"
       ],
-      "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-meat-lover-for-4-people_81c9679f-417b-4829-9ec0-a933c1d2e34f"
+      "toastUrl": ""
     },
     {
-      "name": "Chef's Selection",
-      "size": "for 4",
-      "price": 168,
+      "name": "Build Your Own BBQ Set",
+      "size": "4 guests",
+      "price": 200,
       "grill": [
-        "Whole-Cut Prime Ribeye",
-        "Shrimp",
-        "Marinated Prime Kalbi",
-        "Marbled Black Pepper Beef Brisket",
-        "Thick-Cut Berkshire Pork Belly",
-        "Flavor Marinated Chicken Thigh",
-        "Assorted Vegetables"
+        "3 Prime Grill + 4 Choice Grill"
       ],
       "kitchen": [
-        "Salad for Four",
-        "Miso Soup",
-        "Signature Kimchi",
-        "Korean Egg Soufflé",
-        "BBQLAND Mashed Potato",
-        "Kuroshio Mackerel",
-        "Chilled Buckwheat Noodles for Four",
-        "Sweet Red Bean with Mochi Drops for Four"
+        "4 soups · 4 sides · 3 appetizers · Steamed white rice · Complimentary salad and assorted vegetables"
       ],
-      "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-chefs-selection-for-4-people_0ce564b4-3875-4d74-b3d0-32a29e5a75e2"
+      "toastUrl": ""
+    },
+    {
+      "name": "Build Your Own BBQ Set",
+      "size": "6 guests",
+      "price": 300,
+      "grill": [
+        "6 Prime Grill + 4 Choice Grill"
+      ],
+      "kitchen": [
+        "6 soups · 5 sides · 4 appetizers · Steamed white rice · Complimentary salad and assorted vegetables"
+      ]
     }
   ]
 }
