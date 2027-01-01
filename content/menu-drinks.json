@@ -282,7 +282,7 @@
       ]
     },
     {
-      "column": "right",
+      "column": "left",
       "title": "Red Wine — Glass / Bottle",
       "items": [
         {
@@ -309,7 +309,7 @@
       ]
     },
     {
-      "column": "right",
+      "column": "left",
       "title": "White Wine — Glass / Bottle",
       "items": [
         {
@@ -336,7 +336,7 @@
       ]
     },
     {
-      "column": "left",
+      "column": "right",
       "title": "Sake & Soju — Sake",
       "items": [
         {
