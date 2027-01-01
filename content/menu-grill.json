@@ -8,148 +8,172 @@
         {
           "code": "B01",
           "name": "Japanese A5 Wagyu",
-          "price": 48,
+          "price": 58,
           "priceNote": "",
-          "description": "Whole-cut Japanese A5 Wagyu with exceptional marbling, buttery richness, and melt-in-your-mouth tenderness.",
+          "description": "Whole-cut A5 Wagyu, buttery and melt-in-your-mouth",
           "chefsPick": false,
           "vegetarian": false,
           "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b01-japanese-a5-wagyua5_507479c6-5c12-4157-915c-34918fb465c8"
         },
         {
           "code": "B02",
-          "name": "Prime Filet Mignon",
-          "price": 26,
+          "name": "Prime Thick-Cut Beef Tongue",
+          "price": 36,
           "priceNote": "",
-          "description": "Lean, tender with a buttery-soft bite.",
-          "chefsPick": false,
+          "description": "Juicy and Springy with a rich texture",
+          "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b02-prime-filet-mignon_a047e83e-4f93-42d2-b324-a3157717a178"
+          "toastUrl": ""
         },
         {
           "code": "B03",
-          "name": "Prime Ribeye",
-          "price": 26,
+          "name": "American Wagyu Boneless Short Rib",
+          "price": 29,
           "priceNote": "",
-          "description": "Expertly selected with abundant marbling and exceptional tenderness.",
-          "chefsPick": false,
+          "description": "Tender, richly marbled, delivering a juicy bite",
+          "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b03-prime-ribeye_0712e5c0-5a85-474c-9814-3b05b12e61d3"
+          "toastUrl": ""
         },
         {
           "code": "B05",
-          "name": "Marinated Prime Kalbi",
-          "price": 25,
+          "name": "Prime Filet Mignon",
+          "price": 26,
           "priceNote": "",
-          "description": "Signature marinated, juicy texture, bone-in.",
-          "chefsPick": true,
+          "description": "Lean, tender with a buttery-soft bite",
+          "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b05-marinated-prime-kalbi_c48bf881-256e-4537-8759-bd07e9aafd2b"
+          "toastUrl": ""
         },
         {
           "code": "B06",
-          "name": "Prime Kalbi",
-          "price": 25,
+          "name": "Prime Ribeye",
+          "price": 26,
           "priceNote": "",
-          "description": "Richly marbled for exceptional tenderness, bone-in.",
+          "description": "Abundant marbling, exceptional tenderness",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b06-prime-kalbi_aafce49e-bfc0-4ddd-a17d-caa0b3d9e6ea"
+          "toastUrl": ""
         },
         {
           "code": "B07",
-          "name": "Prime Chuck Short Rib",
-          "price": 18,
+          "name": "Prime Kalbi",
+          "price": 26,
           "priceNote": "",
-          "description": "Beautifully marbled for rich, savory flavor and succulent juiciness.",
+          "description": "Richly marbled for exceptional tenderness, Bone-In",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b07-prime-chuck-short-rib_6774d509-9b3b-4ea8-abe1-b37cb012f19a"
+          "toastUrl": ""
         },
         {
           "code": "B08",
-          "name": "Boneless Short Rib",
-          "price": 18,
+          "name": "Thin Sliced Brisket Wrapped Enoki Mushrooms",
+          "price": 12,
           "priceNote": "",
-          "description": "Tender, richly marbled, delivering a juicy bite.",
+          "description": "Juicy, savory bite with a delicate, crisp finish",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b08-boneless-short-rib_2269aa1a-748b-4e0b-bf9a-e91ef4827f0e"
+          "toastUrl": ""
         },
         {
           "code": "B09",
-          "name": "Lean Black Pepper Steak",
-          "price": 16,
+          "name": "Marinated Beef Short Rib Rolled In A Jar",
+          "price": 32,
           "priceNote": "",
-          "description": "Juicy, flavorful steak with a robust, peppery finish.",
-          "chefsPick": false,
+          "description": "Marinated in our secret sweet soy sauce — sweet, savory, and served in large slices. Contains: Sesame, Wheat, Soy",
+          "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b09-lean-black-pepper-steak_3833a30a-acd5-43ac-83b5-c3acc74798fc"
+          "toastUrl": ""
         },
         {
           "code": "B10",
-          "name": "Marbled Black Pepper Beef Brisket",
-          "price": 12,
+          "name": "Bone In Porterhouse Steak Halal",
+          "price": 28,
           "priceNote": "",
-          "description": "Seasoned with aromatic black pepper for a bold, juicy and flavorful bite.",
+          "description": "Whole halal bone-in steak, lightly marinated — fresh, tender, and juicy. Contains: Sesame, Wheat, Soy",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b10-marbled-black-pepper-beef-brisket_1a9d67c1-21cd-40e3-8d0c-60e23d75b0d4"
+          "toastUrl": ""
         },
         {
           "code": "B11",
-          "name": "Thin Sliced Brisket Wrapped Enoki",
-          "price": 12,
+          "name": "Marinated Prime Kalbi",
+          "price": 26,
           "priceNote": "",
-          "description": "Juicy, savory bite with a delicate, crisp finish.",
+          "description": "Signature Marinated, juicy texture, Bone-In",
           "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b11-thin-sliced-brisket-wrapped-enoki-mushrooms_0e47c38c-c7a2-47a1-8ea8-d6f9ed804fcf"
+          "toastUrl": ""
         },
         {
           "code": "B12",
-          "name": "Prime Thick-Cut Beef Tongue",
-          "price": 32,
+          "name": "Lean Black Pepper Steak",
+          "price": 16,
           "priceNote": "",
-          "description": "Juicy and springy with a rich texture.",
+          "description": "Juicy, flavorful steak with a robust, Peppery finish. Contains: Egg",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-b12-primethick-cut-beef-tongue_8d1b50c2-159e-420b-8eb1-1713de4afa73"
+          "toastUrl": ""
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "B15",
+          "name": "Savory Beef Tips",
+          "price": 16,
+          "description": "Marinated sliced boneless short rib — tender and savory. Contains: Egg"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "B16",
+          "name": "Beef Rib Cubes",
+          "price": 16,
+          "description": "Marinated beef shoulder — savory, with a springy bite. Contains: Wheat, Soy"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "B17",
+          "name": "Marbled Black Pepper Beef Brisket",
+          "price": 12,
+          "description": "Bold, juicy, and flavorful with black pepper. Contains: Egg"
         }
       ]
     },
     {
       "title": "Pork",
-      "column": "left",
+      "column": "right",
       "items": [
         {
           "code": "P01",
-          "name": "Thick-Cut Berkshire Pork Belly",
-          "price": 12,
+          "name": "Berkshire Pork Jowel",
+          "price": 16,
           "priceNote": "",
-          "description": "Richly marbled for exceptional juiciness, buttery tenderness.",
-          "chefsPick": false,
+          "description": "Delicately marbled for juicy tenderness and a pleasantly crisp bite",
+          "chefsPick": true,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-p01-thickcut-berkshire-pork-belly_2d636659-e1f8-4bd6-bd07-16e81b54bb91"
+          "toastUrl": ""
         },
         {
           "code": "P02",
-          "name": "Kimchi Pork Belly",
+          "name": "Thick-Cut Berkshire Pork Belly",
           "price": 12,
           "priceNote": "",
-          "description": "Tender pork belly and flavorful kimchi come together for a rich, juicy bite with a bright, tangy finish.",
+          "description": "Richly marbled for exceptional juiciness, buttery tenderness",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-p02-kimchi-pork-belly_d6da8c0f-c239-4c9a-8311-0bcf450a714e"
+          "toastUrl": ""
         },
         {
           "code": "P03",
-          "name": "Berkshire Pork Jowl",
-          "price": 15,
+          "name": "Kimchi Pork Belly",
+          "price": 12,
           "priceNote": "",
-          "description": "Delicately marbled for juicy tenderness and a pleasantly crisp bite.",
-          "chefsPick": true,
+          "description": "Tender, juicy pork belly with tangy kimchi. Contains: Seafood",
+          "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-p03-berkshire-pork-jowel_f4961dd9-91b1-44db-929b-1466d0dfbfeb"
+          "toastUrl": ""
         }
       ]
     },
@@ -159,36 +183,36 @@
       "items": [
         {
           "code": "L01",
-          "name": "Lamb Chop (2 pcs)",
-          "price": 20,
+          "name": "Lamb Chop (2PCS)",
+          "price": 26,
           "priceNote": "",
-          "description": "American premium lamb, rich, juicy, and tender with bold, savory flavor.",
+          "description": "Tender, juicy premium American lamb",
           "chefsPick": false,
           "vegetarian": false,
           "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-l01-lamb-chop-2pcs_5630df4c-548f-430d-89d2-93910e6b1d40"
         },
         {
           "code": "L02",
-          "name": "Marinated Lamb Ribs",
-          "price": 18,
+          "name": "Halal Lamb Ribs(2pcs)",
+          "price": 22,
           "priceNote": "",
-          "description": "Bone-in tender lamb ribs, offering rich, savory flavor, exceptional juiciness, and a succulent bite.",
-          "chefsPick": true,
+          "description": "Rich, juicy bone-in lamb ribs",
+          "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-l02-boneless-lamb-ribs_dd67afcb-ff0c-4a36-b636-5af4837e16b1"
+          "toastUrl": ""
         }
       ]
     },
     {
       "title": "Poultry",
-      "column": "right",
+      "column": "left",
       "items": [
         {
           "code": "C01",
           "name": "Spicy Chicken Thigh",
           "price": 12,
           "priceNote": "",
-          "description": "Marinated tender boneless chicken thigh with a touch of spice.",
+          "description": "Marinated tender boneless chicken thigh with a touch of spice",
           "chefsPick": false,
           "vegetarian": false,
           "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-c01-spicy-chicken-thigh_cbf3fc4d-7165-4280-9f56-f0cf3d2d3e6d"
@@ -198,7 +222,7 @@
           "name": "Flavor Marinated Chicken Thigh",
           "price": 12,
           "priceNote": "",
-          "description": "Aromatic, char-grilled flavor.",
+          "description": "Aromatic, Char-Grilled Flavor",
           "chefsPick": false,
           "vegetarian": false,
           "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-c02-flavor-marinated-chicken-thigh_1cec112b-1fe9-457a-8ca3-544cc1cb2deb"
@@ -210,24 +234,40 @@
       "column": "right",
       "items": [
         {
-          "code": "S01",
-          "name": "Shrimp",
-          "price": 8,
+          "code": "SF01",
+          "name": "Foil-Wrapped Salmon",
+          "price": 16,
           "priceNote": "",
-          "description": "Plump and succulent.",
+          "description": "Thick-cut salmon with mushrooms, butter, and onion — teriyaki flavor. Contains: Wheat, Soy",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-s01-shrimp_928e35eb-a825-4714-a1bb-5afca19eb9f8"
+          "toastUrl": ""
         },
         {
-          "code": "S02",
-          "name": "Buttered Scallop in the Shell (1 pc)",
-          "price": 10,
+          "code": "SF02",
+          "name": "Squid",
+          "price": 16,
           "priceNote": "",
-          "description": "Grilled with butter to enhance the natural sweetness and tender texture.",
+          "description": "Fresh squid — crisp, springy, and full of flavor. Try it with our house-made dry seasoning.",
+          "chefsPick": true,
+          "vegetarian": false,
+          "toastUrl": ""
+        },
+        {
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-s02-buttered-scallop-in-the-shell1pcs-_76c3bda1-6eb5-425d-8c99-e2235883995f"
+          "code": "SF03",
+          "name": "Buttered Scallop(2pcs)",
+          "price": 12,
+          "description": "Grilled in butter, sweet and tender"
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "SF05",
+          "name": "Shrimp (4pcs)",
+          "price": 8,
+          "description": "Plump and succulent — butter garlic or slightly spicy"
         }
       ]
     },
@@ -237,13 +277,13 @@
       "items": [
         {
           "code": "V01",
-          "name": "Zucchini",
-          "price": 5,
+          "name": "Vegetable Assortment",
+          "price": 14,
           "priceNote": "",
-          "description": "",
+          "description": "Lettuce, pepper, garlic slice, carrot",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v01-zucchini_97ccbd05-5aa2-4649-a741-2b457a20c31d"
+          "toastUrl": ""
         },
         {
           "code": "V02",
@@ -287,13 +327,20 @@
         },
         {
           "code": "V07",
-          "name": "Vegetable Assortment",
-          "price": 14,
+          "name": "Enoki",
+          "price": 8,
           "priceNote": "",
-          "description": "Lettuce, pepper, garlic slice, carrot.",
+          "description": "",
           "chefsPick": false,
           "vegetarian": true,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v07-vegetable-assortment-_b1839633-d842-4376-a6d9-e4d852548770"
+          "toastUrl": ""
+        },
+        {
+          "chefsPick": false,
+          "vegetarian": false,
+          "code": "V08",
+          "name": "Zucchini",
+          "price": 5
         }
       ]
     },
@@ -302,34 +349,24 @@
       "column": "right",
       "items": [
         {
-          "code": "V08",
+          "code": "V09",
           "name": "Real Wasabi",
           "price": 2,
           "priceNote": "",
           "description": "",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v08-real-wasabi_c0280914-12a9-4930-80da-5bf15d263a45"
-        },
-        {
-          "code": "V09",
-          "name": "Pineapple Slice",
-          "price": 2,
-          "priceNote": "",
-          "description": "Grilled pineapple paired with meat creates a unique balance of smoky, sweet, and tangy flavors.",
-          "chefsPick": false,
-          "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v09-pineapple-slice_1964e93a-d2cb-404f-b061-be1d43d755f1"
+          "toastUrl": ""
         },
         {
           "code": "V10",
-          "name": "Nori",
+          "name": "Pineapple Slice",
           "price": 2,
           "priceNote": "",
-          "description": "",
+          "description": "Smoky, sweet, and tangy, great with grilled meat",
           "chefsPick": false,
           "vegetarian": false,
-          "toastUrl": "https://order.toasttab.com/online/bbq-land-31-boston-turnpike/item-v10-nori_91073f3d-c591-4ffa-afb0-1c5c84fdb85e"
+          "toastUrl": ""
         }
       ]
     }
